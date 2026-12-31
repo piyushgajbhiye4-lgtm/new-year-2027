@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070707">
+  <meta name="description" content="Step into 2027 with a little magic, golden fireworks and a wish made just for you.">
+  <title>Happy New Year 2027 | A Golden Beginning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="New Year 2027 home"><span class="brand-mark">✦</span> A GOLDEN BEGINNING</a>
+    <button id="musicToggle" class="music-toggle" type="button" aria-pressed="false">
+      <span class="music-icon">♫</span><span id="musicLabel">MUSIC: OFF</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span></span> THE COUNTDOWN TO A NEW CHAPTER <span></span></div>
+      <p class="welcome">A fresh start. A thousand possibilities.</p>
+      <div class="year-wrap">
+        <div class="year-glow"></div>
+        <h1 class="year" aria-label="2027"><span>2</span><span>0</span><span>2</span><span>7</span></h1>
+      </div>
+      <h2 class="headline">HAPPY <em>NEW YEAR</em></h2>
+      <p class="subline">May your next chapter shine brighter than ever.</p>
+
+      <div class="countdown" aria-label="Countdown to 2027">
+        <div class="time-card"><strong id="days">--</strong><small>DAYS</small></div>
+        <b class="colon">:</b>
+        <div class="time-card"><strong id="hours">--</strong><small>HOURS</small></div>
+        <b class="colon">:</b>
+        <div class="time-card"><strong id="minutes">--</strong><small>MINUTES</small></div>
+        <b class="colon">:</b>
+        <div class="time-card"><strong id="seconds">--</strong><small>SECONDS</small></div>
+      </div>
+
+      <div class="wish-panel" id="wishPanel">
+        <div class="panel-star">✧</div>
+        <p class="panel-kicker">A LITTLE MAGIC, JUST FOR YOU</p>
+        <h3>Dear Ankita,</h3>
+        <p class="panel-copy">May 2027 bring you endless reasons to smile, beautiful surprises, peaceful days and memories worth keeping. Keep shining, keep growing, and may everything good find its way to you.</p>
+        <button class="gold-button secret-button" id="secretToggle" type="button" aria-expanded="false" aria-controls="secretMessage">REVEAL A SECRET MESSAGE <span>✦</span></button>
+        <div id="secretMessage" class="secret-message" hidden aria-live="polite">
+          <div class="wish-divider">✧ &nbsp; A LITTLE SECRET &nbsp; ✧</div>
+          <div class="personal-letter">
+            <p>This is my last message. I hope this year starts with lots of enjoyment, brings light into your life, and helps all your problems get sorted out. The year that has passed brought you through a lot, and I truly wish that everything you have been hoping for comes your way. May you achieve all the success you dream of, and always stay strong enough to face whatever comes next.</p>
+            <p>I may not be worthy of you, and it's true that I will never stop loving you. Yes, I know I behave childishly, and I keep making the same mistakes. I always wanted to be a sweet part of your life. I don't know whether I ever could be, but you are the best part of my life, and I could never forget you.</p>
+            <p>At last, about what I told you earlier: it was not your fault at all. There was never any wrong intention behind the messages I sent you. Ha, hurt hota hai mujhe jab aap message ke beech-beech mein gayab ho jaate the, when my messages were left on seen, or when replies came late. Mujhe aapse kabhi kuch chahiye hi nahi tha; bas thoda waqt chahiye tha. Jab aap baat kar rahe ho, chahe sirf 5 minute hi sahi, I just wanted you to be present and talk to me. Haan, shayad main thoda zyada expect kar raha tha. I know.</p>
+            <p>At last, I'm sorry. I will not trouble you anymore. No more arguments, no more lies, no more misunderstandings. Live happy and healthy. And congratulations in advance for your car and for becoming Maasi — the child is going to be so lucky to have you.</p>
+            <p>You don't need to reply. I'm deactivating all my social media accounts. I'm not angry with you; I just don't want any problems from my side.</p>
+            <p class="letter-signoff">Byeee...<br>Happy New Year once again. ❤️</p>
+          </div>
+          <div class="wish-divider">✦</div>
+        </div>
+      </div>
+      <div class="scroll-note"><span></span> SCROLL TO FEEL THE MAGIC</div>
+    </section>
+
+    <section class="closing">
+      <div class="closing-star">✦</div>
+      <p class="closing-kicker">HERE'S TO NEW BEGINNINGS</p>
+      <h2>Make it a year<br><em>to remember.</em></h2>
+      <p>More laughter. More courage. More moments that matter.</p>
+      <button class="replay-button" id="celebrateAgain" type="button">✧ CELEBRATE AGAIN ✧</button>
+      <footer>MADE WITH <span>♥</span> FOR EVERYONE · 2027</footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
